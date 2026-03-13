@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HS | Hector S. Longas — Dev</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="#inicio" class="nav-logo">HS</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobremi">Sobre Mí</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#curriculum">Curriculum</a></li>
+      <li><a href="#portafolio">Portafolio</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn"><i class="fa-solid fa-bars" title="menu"></i></button>
+  </nav>
+
+  <!-- ========= HERO ========= -->
+  <section id="inicio">
+    <div class="hero-inner">
+      <div class="hero-img-wrap">
+        <div class="hero-img-frame">
+          <!-- Reemplaza por: <img src="img/hero.png" alt="Hector Longas"> -->
+          <img src="img/hero..png" alt="Hector Longas">
+        </div>
+      <div class="orbit">
+        <div class="orbit-dot"></div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-tag">Desarrollador Web</div>
+      <h1 class="hero-name">Hector S. <span>Longas</span></h1>
+      <div class="hero-role">
+        <span class="typed-text" id="typedText" title="Rol profesional"></span>
+        <span class="cursor-blink"></span>
+      </div>
+      <p class="hero-desc">
+        Apasionado por construir experiencias web modernas. Especializado en desarrollo
+        Full Stack con tecnologías como <strong>React, Node.js</strong> y más.
+        Siempre aprendiendo, siempre construyendo.
+      </p>
+      <div class="hero-btns">
+        <a href="#portafolio" class="btn-primary"><i class="fa-solid fa-code"></i> Ver Proyectos</a>
+        <a href="#contacto" class="btn-outline"><i class="fa-solid fa-paper-plane"></i> Contactar</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/Stiven-Longas" title="GitHub" target="_blank" rel="noopener noreferrer" > <i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/stiven-longas-0525423aa/" title="LinkedIn" target="_blank" rel="noopener noreferrer" ><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://wa.me/573103301671" title="WhatsApp" target="_blank" rel="noopener noreferrer" ><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ========= SOBRE MÍ ========= -->
+  <section id="sobremi">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-label">Quien soy</div>
+        <h2 class="section-title">Sobre <span>Mí</span></h2>
+      </div>
+
+      <div class="sobremi-grid">
+        <div class="reveal">
+          <p>
+            <strong>Hola, soy Hector.</strong> Soy desarrollador web Full Stack con
+            pasión por crear interfaces modernas e intuitivas. Actualmente en formación
+            como Tecnólogo en Análisis y Desarrollo de Software en el SENA.
+          </p>
+          <p>
+            Me enfoco en escribir código limpio, aprender nuevas tecnologías y
+            construir proyectos que resuelvan problemas reales.
+          </p>
+          <ul class="data-list">
+            <li><span class="label">Nacimiento</span><span class="value">27 — 04 — 2007</span></li>
+            <li><span class="label">Teléfono</span><span class="value">+57 310 330 1671</span></li>
+            <li><span class="label">Email</span><span class="value">longasstiven829@gmail.com</span></li>
+            <li><span class="label">Website</span><span class="value">www.HSlongas.dev</span></li>
+            <li><span class="label">Ubicación</span><span class="value">Gigante, Huila, Colombia</span></li>
+          </ul>
+          <br>
+          <a href="#" class="btn-primary" style="margin-top:12px">
+            <i class="fa-solid fa-download"></i> Descargar CV
+          </a>
+        </div>
+
+        <div class="reveal delay-1">
+          <div class="section-label" style="margin-bottom:20px">Intereses</div>
+          <div class="intereses-grid">
+            <div class="interes-card"><i class="fa-solid fa-gamepad"></i><span>Juegos</span></div>
+            <div class="interes-card"><i class="fa-solid fa-headphones"></i><span>Música</span></div>
+            <div class="interes-card"><i class="fa-solid fa-film"></i><span>Películas</span></div>
+            <div class="interes-card"><i class="fa-solid fa-plane"></i><span>Viajar</span></div>
+            <div class="interes-card"><i class="fa-solid fa-laptop-code"></i><span>Tecnología</span></div>
+            <div class="interes-card"><i class="fa-solid fa-futbol"></i><span>Fútbol</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= SKILLS ========= -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-label">Capacidades</div>
+        <h2 class="section-title">Mis <span>Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="reveal">
+          <div class="skills-col">
+            <h3>// Technical</h3>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">JavaScript</span><span class="pct">75%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="75"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">HTML & CSS</span><span class="pct">89%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="89"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">React</span><span class="pct">75%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="75"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">Node.js</span><span class="pct">70%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="70"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">Photoshop</span><span class="pct">90%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="90"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal delay-1">
+          <div class="skills-col">
+            <h3>// Professional</h3>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">Comunicación</span><span class="pct">85%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">Trabajo en Equipo</span><span class="pct">90%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">Creatividad</span><span class="pct">99%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="99"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">Dedicación</span><span class="pct">80%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="name">Project Management</span><span class="pct">70%</span></div>
+              <div class="skill-track">
+                <div class="skill-fill" data-nivel="70"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="tech-stack reveal delay-2">
+        <h3>// Stack Tecnológico</h3>
+        <div class="tech-icons">
+          <div class="tech-icon"><i class="fa-brands fa-html5" style="color:#e34f26"></i><span>HTML5</span></div>
+          <div class="tech-icon"><i class="fa-brands fa-css3-alt" style="color:#1572b6"></i><span>CSS3</span></div>
+          <div class="tech-icon"><i class="fa-brands fa-js" style="color:#f7df1e"></i><span>JavaScript</span></div>
+          <div class="tech-icon"><i class="fa-brands fa-react" style="color:#61dafb"></i><span>React</span></div>
+          <div class="tech-icon"><i class="fa-brands fa-node-js" style="color:#68a063"></i><span>Node.js</span></div>
+          <div class="tech-icon"><i class="fa-brands fa-git-alt" style="color:#f05032"></i><span>Git</span></div>
+          <div class="tech-icon"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+          <div class="tech-icon"><i class="fa-solid fa-database" style="color:#336791"></i><span>SQL</span></div>
+          <div class="tech-icon"><i class="fa-brands fa-npm" style="color:#cb3837"></i><span>NPM</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CURRICULUM ========= -->
+  <section id="curriculum">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-label">Trayectoria</div>
+        <h2 class="section-title">Curri<span>culum</span></h2>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="reveal">
+          <div class="timeline-col">
+            <h3>// Educación</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="date">2024 — 2026</span>
+                <h4>Tecnólogo en Análisis y Desarrollo de Software</h4>
+                <span class="place">SENA — Centro Agroempresarial del Huila</span>
+                <p>Formación en desarrollo de software, análisis de sistemas, bases de datos y creación de aplicaciones
+                  web con tecnologías modernas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal delay-1">
+          <div class="timeline-col">
+            <h3>// Proyectos Académicos</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="date">2025</span>
+                <h4>Portafolio Personal</h4>
+                <span class="place">Proyecto Web</span>
+                <p>Desarrollo de portafolio personal con HTML, CSS y JavaScript. Diseño responsivo y animaciones custom.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <span class="date">2024</span>
+                <h4>Primer Proyecto Web</h4>
+                <span class="place">Proyecto SENA</span>
+                <p>Desarrollo de aplicación web como proyecto académico del programa de formación.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= PORTAFOLIO ========= -->
+  <section id="portafolio">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-label">Trabajos</div>
+        <h2 class="section-title">Porta<span>folio</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-thumb"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JS</span>
+            </div>
+            <h3>Portafolio Personal</h3>
+            <p>Sitio web personal con diseño futurista, animaciones CSS y estructura responsive.</p>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Código</a>
+              <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-1">
+          <div class="project-thumb"><i class="fa-solid fa-store"></i></div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">Node.js</span>
+            </div>
+            <h3>Proyecto Académico SENA</h3>
+            <p>Aplicación web desarrollada como parte del programa de formación en ADSO.</p>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Código</a>
+              <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-2">
+          <div class="project-thumb"><i class="fa-solid fa-plus"></i></div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="project-tag">Próximamente</span>
+            </div>
+            <h3>Tu Próximo Proyecto</h3>
+            <p>Aquí irá tu próximo proyecto. ¡Sigue construyendo y llenando este espacio!</p>
+            <div class="project-links">
+              <a href="#contacto" class="project-link"><i class="fa-solid fa-code"></i> En progreso...</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CONTACTO ========= -->
+  <section id="contacto">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-label">Hablemos</div>
+        <h2 class="section-title">Conta<span>cto</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="contact-info">
+            <h3>¿Tienes un proyecto en mente?</h3>
+            <p>Estoy disponible para proyectos freelance, colaboraciones o simplemente para conectar. ¡No dudes en
+              escribirme!</p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="info">
+                  <div class="label">Email</div>
+                  <div class="val">longasstiven829@gmail.com</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="info">
+                  <div class="label">Teléfono</div>
+                  <div class="val">+57 310 330 1671</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="info">
+                  <div class="label">Ubicación</div>
+                  <div class="val">Gigante, Huila, Colombia</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal delay-1">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nombre</label>
+                <input type="text" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="tu@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Asunto</label>
+              <input type="text" placeholder="¿De qué se trata?" required />
+            </div>
+            <div class="form-group">
+              <label>Mensaje</label>
+              <textarea rows="5" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+            </div>
+            <button type="submit" class="btn-send" id="btnSend">
+              <i class="fa-solid fa-paper-plane"></i> Enviar Mensaje
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">HS</span>
+    <p>© 2025 — HECTOR S. LONGAS &nbsp;/&nbsp; DESARROLLADOR FULL STACK</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
